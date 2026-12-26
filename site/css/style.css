@@ -329,3 +329,35 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* ===== Fact-check samples page ===== */
+.section__cta { margin-top: 32px; }
+.checks-page { padding: calc(var(--nav-h) + 56px) 0 80px; }
+.checks-page .container { max-width: 860px; }
+.checks-page h1 { font-size: clamp(2.1rem, 5vw, 3.25rem); }
+.note { margin-top: 20px; padding: 12px 16px; border-left: 3px solid var(--accent); background: var(--surface); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; color: var(--muted); font-size: .9375rem; }
+.sub { font-size: 1.5rem; margin: 40px 0 16px; }
+.method, .check ul, .check ol { display: grid; gap: 8px; padding-left: 22px; }
+.method, .check ol { list-style: decimal; }
+.check ul { list-style: disc; }
+.summary { display: grid; gap: 8px; margin-bottom: 40px; }
+.summary a { display: grid; grid-template-columns: 1fr 200px 120px; gap: 16px; align-items: center; padding: 12px 16px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); }
+.summary a:hover { border-color: var(--accent); }
+.summary em { font-style: normal; font-family: var(--font-mono); font-size: .75rem; color: var(--muted); }
+.summary .verdict { padding: 6px; font-size: .875rem; }
+.check { margin-top: 24px; }
+.check__top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.check__top .verdict { padding: 6px 16px; }
+.check h2 { margin-top: 16px; font-size: 1.5rem; }
+.check h3 { margin: 24px 0 10px; font-size: 1.0625rem; }
+.check blockquote, .check .claim { margin: 14px 0 6px; padding-left: 14px; border-left: 3px solid var(--border-strong); color: #d4d4d8; }
+.check blockquote + .muted, .check .claim + .muted { font-size: .875rem; }
+.change { margin-top: 16px; }
+.sources a { color: var(--accent-2); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.ha { margin-top: 24px; padding: 14px 16px; border-radius: var(--radius-sm); background: var(--accent-soft); border: 1px solid rgba(59,130,246,.3); }
+
+@media (max-width: 760px) {
+  .page-back { width: auto; }
+  .summary a { grid-template-columns: 1fr; gap: 6px; }
+  .summary .verdict { justify-self: start; padding: 4px 14px; }
+}

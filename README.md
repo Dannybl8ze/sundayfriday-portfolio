@@ -2,6 +2,8 @@
 
 Personal portfolio for AI Evaluation & Engineering. Live at **https://sundayfriday.vercel.app**
 
+It includes [sample fact-checks](https://sundayfriday.vercel.app/factchecks) of claims about Nigeria's 2027 elections.
+
 The site is plain HTML/CSS/JS with no build step. Its "Ask my AI" assistant answers visitors' questions about my experience and projects through a small Python backend that calls **Amazon Bedrock** from an **AWS EC2** instance.
 
 ## Architecture

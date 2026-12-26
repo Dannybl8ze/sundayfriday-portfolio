@@ -16,7 +16,10 @@ Contact: sdfridaysd@gmail.com · LinkedIn: https://www.linkedin.com/in/dannybl8z
 - AI data quality: hallucination detection, data annotation and QA, RLHF and SFT support, adversarial red-teaming, bias identification and risk flagging, content moderation and policy adherence
 - Engineering: Python, Google ADK 2.0, Model Context Protocol (FastMCP), FastAPI, Flask, Next.js, TypeScript, Tailwind, SQL/MySQL, C, Shell, Docker, Git
 - Cloud: Google Cloud (Vertex AI Agent Engine, Cloud Run, Pub/Sub), AWS (EC2, Bedrock, IAM)
-- Locale & language: English (Nigeria), Nigerian popular culture, cultural relevance assessment
+- Languages: English (fluent), Hausa (fluent: speaks, reads and writes), Igbo (understands)
+- Locale: Nigeria, Nigerian popular culture, cultural relevance assessment
+- Trust & Safety: content moderation, community guidelines, policy adherence, red-teaming
+- Open-source (OSINT) research: finding, weighing and citing public evidence to verify claims
 - Work habits: meets quality and accuracy targets, self-managed remote work, adapts quickly to changing guidelines, confidentiality and data privacy
 
 ## Fact-checking and misinformation
@@ -26,6 +29,8 @@ Sunday checked claims in social media posts, including:
 - Scam claims: fake giveaways, job offers and investment schemes, checked for whether the named organisation really made the offer.
 
 The workflow: read the whole post to find the main claim; sort it by topic; search for evidence; weigh each source for relevance, reliability and date; give a verdict (True, Partly false, False or Unverified) backed by the strongest source.
+
+Sample fact-checks of claims about the 2027 Nigerian elections are at https://sundayfriday.vercel.app/factchecks. They are portfolio samples, not client work.
 
 Client project names are confidential.
 

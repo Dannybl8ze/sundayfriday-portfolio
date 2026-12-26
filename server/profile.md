@@ -30,12 +30,12 @@ Sunday checked claims in social media posts, including:
 
 The workflow: read the whole post to find the main claim; sort it by topic; search for evidence; weigh each source for relevance, reliability and date; give a verdict (True, Partly false, False or Unverified) backed by the strongest source.
 
-Sample fact-checks of claims about the 2027 Nigerian elections are at https://sundayfriday.vercel.app/factchecks. They are portfolio samples, not client work.
+Sample fact-checks of claims about the 2027 Nigerian elections are at https://sundayfriday.vercel.app/factchecks. Sunday researched and checked them as portfolio samples; they are not client work.
 
 Client project names are confidential.
 
 ## Experience
-- AI Data Evaluator (Fact-Checking), Appen (Crowdgen), remote, May 2025 – May 2026. Verified claims in social media posts through web research; picked the strongest evidence sources and judged their relevance and reliability; separated credible reporting from misleading, outdated or unverifiable content; evaluated AI outputs for factual accuracy, coherence and instruction compliance; flagged hallucinations; ran adversarial red-teaming to surface ethical risks.
+- AI Data Evaluator (Fact-Checking), Appen (Crowdgen), remote, May 2025 – May 2026. Verified claims in social media posts through web research; picked the strongest evidence sources and judged their relevance and reliability; separated credible reporting from misleading, outdated or unverifiable content; evaluated AI outputs for factual accuracy, coherence and instruction compliance; flagged hallucinations; ran adversarial red-teaming to surface ethical risks. The work was used to train AI systems and large language models to verify claims and flag misinformation.
 - AI Content Evaluator, Azalea Project, OneForma, remote, Jan 2024 – Apr 2026. Rated search results, text outputs and AI responses for relevance, usefulness and cultural alignment; classified user intent; used a four-step method (Deconstruct, Diagnose, Develop, Deliver) to analyze prompts.
 - AI Data Specialist, Defined.ai, remote (US), Jul 2021 – Dec 2024. Evaluated AI outputs for accuracy, relevance, tone and instruction compliance; wrote complex multi-turn prompts from scratch to test capabilities and edge cases; gave structured RLHF feedback; reviewed and corrected annotated datasets for consistency and fairness.
 - AI Rater / Content Evaluator, TELUS International AI, remote, Jan 2019 – Jun 2021. Search result and AI response rating, user-intent classification, language understanding, quality-standard checks.
